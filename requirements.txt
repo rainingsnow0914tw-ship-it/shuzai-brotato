@@ -1,0 +1,8 @@
+numpy
+sounddevice
+faster-whisper
+google-auth
+requests
+pypinyin
+# 只有「腦」要用 Claude 的人才需要：
+# anthropic
