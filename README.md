@@ -2,6 +2,10 @@
 
 你用講的，他用講的回你。會跟你一起打、會頂嘴，你倒下的時候會先哄你。
 
+![三個人一起打：左上是你，右上是薯仔，左下是 Jimmy。下面的白條是他們講的話](docs/preview.gif)
+
+左上角是你，右上角是 AI 薯仔，左下角是 AI Jimmy。下面的白條是他們真的講出口的話。
+
 《土豆兄弟》（Brotato）本來就能兩個人同一台電腦玩。這裡把二號玩家換成 AI「薯仔」，還可以再加一個毒舌大姐「Jimmy」當三號。
 
 **English:** A voice-chat AI teammate for Brotato local co-op. You talk, it talks back (Taiwanese Mandarin or Cantonese), plays player 2, buys its own gear, and can take your controller for a moment when you ask. An optional third player, Jimmy, teases it. Movement and dodging come from a modified copy of [BOTato](https://github.com/boardengineer/botato) by boardengineer. The language model listens, talks and sets direction. Windows only. Docs are in Chinese.
@@ -17,6 +21,10 @@
 - **逛商店**：問他「這個要不要買」。他會看你的錢、屬性和游標停在哪一樣，每間店最多主動推薦一次。
 - **記性**：打過幾場、倒在哪一波、你笑過哪句，寫在看得懂的文字檔裡。
 - **兩種話**：說「講廣東話」「講國語」就換。
+
+![商店裡，Jimmy 叫你別理薯仔亂報價，薯仔說自己只有 10 塊](docs/shop.png)
+
+逛個商店也會吵架。
 
 ## 誰在做什麼
 像開自排車：
