@@ -44,7 +44,44 @@
 - **沒有 .dll 或 .exe**，原始碼都在這裡。2026 年 12 月有人在土豆兄弟的工作坊放病毒模組，裝任何模組之前，包括這個，都請先看一眼。
 
 ## 裝
-看 [安裝.md](安裝.md)。需要會一點 Python，目前沒有一鍵安裝。
+沒有一鍵安裝。不會寫程式的話，請你的 AI 幫你裝：打開 Claude Code、Codex 這類能在你電腦上動手的 AI，把下面這段貼給它。
+
+```text
+請幫我在這台 Windows 電腦上裝「薯仔」，土豆兄弟的語音 AI 隊友：
+https://github.com/rainingsnow0914tw-ship-it/shuzai-brotato
+
+1. 先讀完 README.md 和 安裝.md，再把程式掃過一遍。有讓你覺得不安全的地方，先停下來告訴我。
+2. 檢查我的電腦：Windows 11、Steam 版土豆兄弟 1.2.0.8、Python 3.11 以上、PowerShell 7、gcloud。缺什麼先跟我說，我同意了再裝。
+3. 用白話告訴我：什麼聲音和畫面會送到 Google、大概會花多少錢。我說可以才繼續。
+4. 開 Google Cloud 帳單、綁卡、登入、輸入密碼都由我自己來，你告訴我按哪裡就好。
+5. 照 安裝.md 建環境、裝套件、填 機器設定.json。這個檔有我的帳號，不要上傳，也不要貼給別人。
+6. 先跑「靜音試開」，在 godot.log 看到 PASS wave 2 才算裝好。沒看到就去找原因，不要跟我說裝好了。
+7. 不要改我原本的遊戲和存檔，也不要裝別的模組。
+8. 都好了以後，教我怎麼開、怎麼關、花費上限在哪裡改小。
+```
+
+Google Cloud 要綁信用卡那一步，一定要你本人來。想自己動手的，看 [安裝.md](安裝.md)。
+
+<details>
+<summary>English: paste this to your AI coding agent</summary>
+
+```text
+Please install "Shuzai", a voice-chat AI teammate for Brotato, on this Windows PC:
+https://github.com/rainingsnow0914tw-ship-it/shuzai-brotato
+
+1. Read README.md and 安裝.md (the install guide, in Chinese) first, then skim the code. If anything looks unsafe, stop and tell me.
+2. Check my PC: Windows 11, Steam Brotato 1.2.0.8, Python 3.11+, PowerShell 7, gcloud. Tell me what is missing and install it only after I agree.
+3. Explain in plain words what audio and screen images go to Google and roughly what it costs. Continue only when I say yes.
+4. I will do Google Cloud billing, card, sign-in and passwords myself. Just tell me where to click.
+5. Follow 安裝.md: create the environment, install packages, fill in 機器設定.json. That file holds my account, so never upload or share it.
+6. Run the silent test first. It is installed only when godot.log shows PASS wave 2. If it does not, find out why.
+7. Do not touch my original game or saves, and do not install other mods.
+8. When it works, show me how to start it, stop it, and lower the spending cap.
+```
+
+It speaks Taiwanese Mandarin or Cantonese. There is no English voice yet.
+
+</details>
 
 ## 還不行的
 - 只在兩台 Windows 11、遊戲 1.2.0.8 跑過。遊戲更新可能會壞。
